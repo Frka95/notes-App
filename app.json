@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "notes-App",
+    "slug": "notes-app",
+    "version": "1.0.0",
+    "scheme": "notesapp",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
